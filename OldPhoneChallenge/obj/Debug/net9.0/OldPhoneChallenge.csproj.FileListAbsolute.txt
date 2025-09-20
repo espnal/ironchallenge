@@ -1,0 +1,11 @@
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\bin\Debug\net9.0\OldPhoneChallenge.deps.json
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\bin\Debug\net9.0\OldPhoneChallenge.dll
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\bin\Debug\net9.0\OldPhoneChallenge.pdb
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\obj\Debug\net9.0\OldPhoneChallenge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\obj\Debug\net9.0\OldPhoneChallenge.AssemblyInfoInputs.cache
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\obj\Debug\net9.0\OldPhoneChallenge.AssemblyInfo.cs
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\obj\Debug\net9.0\OldPhoneChallenge.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\obj\Debug\net9.0\OldPhoneChallenge.dll
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\obj\Debug\net9.0\refint\OldPhoneChallenge.dll
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\obj\Debug\net9.0\OldPhoneChallenge.pdb
+C:\Users\MSI\Desktop\Estudios\Challenge\OldPhoneChallenge\obj\Debug\net9.0\ref\OldPhoneChallenge.dll
